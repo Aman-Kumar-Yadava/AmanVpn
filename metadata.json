@@ -1,0 +1,6 @@
+{
+  "name": "ARIYAN A9X BD CAPTURE",
+  "description": "Per-app VPN & proxy packet capture with pro Protobuf-to-Python package builder and batch Aryan decoder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
